@@ -70,6 +70,7 @@ androidx-room-annotation-processor = {group = "androidx.room", name = "room-comp
 # navigation
 androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigationCompose" }
 
+
 [bundles]
 lifecycle = ["lifecycle-runtime", "lifecycle-viewmodel", "composeRuntimeLifecycle"]
 datastore = ["datastore-android", "datastore-pref"]

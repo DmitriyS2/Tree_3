@@ -1,6 +1,6 @@
 package com.sdv.main_feature.di
 
-import com.sdv.main_feature.data.repository.MainRepository
+import com.sdv.main_feature.domain.repository.MainRepository
 import com.sdv.main_feature.data.repository.MainRepositoryImpl
 import dagger.Binds
 import dagger.Module
