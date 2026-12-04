@@ -21,7 +21,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "Tree3"
 include(":app")
-include(":data")
+include(":database")
 include(":domain")
 include(":datastore")
 include(":common")

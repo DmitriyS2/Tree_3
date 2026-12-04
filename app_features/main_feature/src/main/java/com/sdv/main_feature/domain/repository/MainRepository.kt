@@ -1,4 +1,4 @@
-package com.sdv.main_feature.data.repository
+package com.sdv.main_feature.domain.repository
 
 import com.sdv.main_feature.domain.model.NodeUI
 import kotlinx.coroutines.flow.Flow

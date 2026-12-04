@@ -1,6 +1,6 @@
 package com.sdv.main_feature.domain.usecase
 
-import com.sdv.main_feature.data.repository.MainRepository
+import com.sdv.main_feature.domain.repository.MainRepository
 import com.sdv.main_feature.domain.model.NodeUI
 import javax.inject.Inject
 
